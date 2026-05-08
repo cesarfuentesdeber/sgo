@@ -1,0 +1,48 @@
+nest g module cliente
+nest g service cliente
+nest g controller cliente
+nest g class  cliente/dto/cliente.dto
+
+nest g module canal-difusion-sync
+nest g service canal-difusion-sync
+nest g controller canal-difusion-sync
+nest g class  canal-difusion-sync/dto/canal-difusion.dto
+
+nest g module productos
+nest g service productos
+nest g controller productos
+nest g class  productos/dto/productos.dto
+
+nest g module agentes
+nest g service agentes
+nest g controller agentes
+nest g class  agentes/dto/agentes.dto
+
+
+nest g module acuerdos
+nest g service acuerdos
+nest g controller acuerdos
+nest g class  acuerdos/dto/acuerdos.dto
+
+nest g module pedidos
+nest g service pedidos
+nest g controller pedidos
+nest g class  pedidos/dto/pedidos.dto
+
+
+
+grant usage on schema public to postgres;
+grant all privileges on all tables in schema public to postgres;
+grant all privileges on all sequences in schema public to postgres;
+grant all privileges on all functions in schema public to postgres;
+
+grant usage on schema public to ser vice_role;
+grant all privileges on all tables in schema public to service_role;
+grant all privileges on all sequences in schema public to service_role;
+grant all privileges on all functions in schema public to service_role;
+
+alter default privileges in schema public
+grant all on tables to service_role;
+
+alter default privileges in schema public
+grant all on sequences to service_role;
